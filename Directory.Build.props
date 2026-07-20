@@ -1,0 +1,10 @@
+<Project>
+  <PropertyGroup>
+    <GameDir>D:\SteamLibrary\steamapps\common\Megabonk</GameDir>
+    <BepInExCore>$(GameDir)\BepInEx\core</BepInExCore>
+    <GameInterop>$(GameDir)\BepInEx\interop</GameInterop>
+    <TargetFramework>net6.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+</Project>
